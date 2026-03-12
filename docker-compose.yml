@@ -1,8 +1,8 @@
 services:
   front:
-    image: ghcr.io/laelian-r/tp_devops_react:latest
+    build: .
     ports:
-      - "3000:3000"
+      - "3005:3000"
     environment:
       - NODE_ENV=production
       - SQL_PAGE_SIZE=25
