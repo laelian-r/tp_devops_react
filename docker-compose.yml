@@ -1,6 +1,6 @@
 services:
   front:
-    build: .
+    image: ghcr.io/laelian-r/tp_devops_react:latest
     ports:
       - "3000:3000"
     environment:
